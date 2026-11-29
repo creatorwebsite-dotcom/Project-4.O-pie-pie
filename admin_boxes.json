@@ -1,27 +1,18 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-11-29 08:26:55 PM IST",
+  "updated_at": "2026-11-30 03:56:54 AM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 123,
-  "unseen_auto_published_count": 1315,
+  "pruned_posts_last_run": 13,
+  "unseen_auto_published_count": 1345,
   "category_counts": {
-    "latest_jobs": 328,
-    "results": 252,
-    "admit_cards": 283,
-    "answer_keys": 64,
-    "syllabus": 120,
-    "admissions": 268
+    "latest_jobs": 334,
+    "results": 255,
+    "admit_cards": 294,
+    "answer_keys": 67,
+    "syllabus": 122,
+    "admissions": 273
   },
   "trending_top_6": [
-    {
-      "id": "3919c89162dd",
-      "title": "UPESSC TGT Online Form (17,735 Posts)",
-      "sub": "Date Extended",
-      "url": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
-      "details": "Application Fee For General, EWS, OBC : ₹ 1000/- For SC, ST : ₹ 500/- For PH : ₹ 300/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-      "rushScore": 140,
-      "active": true
-    },
     {
       "id": "2e8d379fabc1",
       "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
@@ -29,6 +20,15 @@
       "url": "https://apply.upessc.org/",
       "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
+      "active": true
+    },
+    {
+      "id": "3919c89162dd",
+      "title": "UPESSC TGT Online Form (17,735 Posts)",
+      "sub": "Date Extended",
+      "url": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
+      "details": "Application Fee For General, EWS, OBC : ₹ 1000/- For SC, ST : ₹ 500/- For PH : ₹ 300/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "rushScore": 138,
       "active": true
     },
     {
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "29 Nov 2026, 08:27:05 PM IST",
-  "last_2hr_sync_iso": "2026-11-29T20:27:05+05:30",
+  "last_2hr_sync_ist": "30 Nov 2026, 03:57:08 AM IST",
+  "last_2hr_sync_iso": "2026-11-30T03:57:08+05:30",
   "last_trigger_source": "schedule"
 }
