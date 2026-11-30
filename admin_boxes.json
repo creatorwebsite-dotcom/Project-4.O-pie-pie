@@ -1,27 +1,18 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-11-30 11:21:55 AM IST",
+  "updated_at": "2026-11-30 11:40:44 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 116,
-  "unseen_auto_published_count": 1271,
+  "pruned_posts_last_run": 5,
+  "unseen_auto_published_count": 1323,
   "category_counts": {
-    "latest_jobs": 326,
-    "results": 247,
-    "admit_cards": 276,
-    "answer_keys": 65,
-    "syllabus": 120,
-    "admissions": 237
+    "latest_jobs": 342,
+    "results": 255,
+    "admit_cards": 283,
+    "answer_keys": 72,
+    "syllabus": 124,
+    "admissions": 247
   },
   "trending_top_6": [
-    {
-      "id": "3919c89162dd",
-      "title": "UPESSC TGT Online Form (17,735 Posts)",
-      "sub": "Date Extended",
-      "url": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
-      "details": "Application Fee For General, EWS, OBC : ₹ 1000/- For SC, ST : ₹ 500/- For PH : ₹ 300/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-      "rushScore": 140,
-      "active": true
-    },
     {
       "id": "2e8d379fabc1",
       "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
@@ -66,6 +57,15 @@
       "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
+    },
+    {
+      "id": "6e0507364114",
+      "title": "IBPS Clerk Prelims Result 2026",
+      "sub": "Result",
+      "url": "https://www.ibps.in/",
+      "details": "As of 23 November 2026, the official result link has not been independently confirmed as active. Candidates should visit the recruitment page regularly to check for the latest announcement.",
+      "rushScore": 125,
+      "active": true
     }
   ],
   "standard_boxes": [
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "30 Nov 2026, 11:22:11 AM IST",
-  "last_2hr_sync_iso": "2026-11-30T11:22:11+05:30",
+  "last_2hr_sync_ist": "30 Nov 2026, 11:40:57 PM IST",
+  "last_2hr_sync_iso": "2026-11-30T23:40:57+05:30",
   "last_trigger_source": "schedule"
 }
