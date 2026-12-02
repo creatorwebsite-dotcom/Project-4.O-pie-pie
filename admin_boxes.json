@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-01 02:43:58 PM IST",
+  "updated_at": "2026-12-02 01:01:09 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 5,
-  "unseen_auto_published_count": 1407,
+  "pruned_posts_last_run": 262,
+  "unseen_auto_published_count": 1160,
   "category_counts": {
-    "latest_jobs": 361,
-    "results": 271,
-    "admit_cards": 315,
-    "answer_keys": 73,
-    "syllabus": 129,
-    "admissions": 258
+    "latest_jobs": 301,
+    "results": 221,
+    "admit_cards": 272,
+    "answer_keys": 54,
+    "syllabus": 100,
+    "admissions": 212
   },
   "trending_top_6": [
     {
@@ -41,6 +41,15 @@
       "active": true
     },
     {
+      "id": "0b83fe674ce6",
+      "title": "IBPS Clerk Prelims Result 2026 Out Today",
+      "sub": "Result",
+      "url": "https://www.ibps.in/",
+      "details": "The IBPS Clerk recruitment process is being conducted for 11,663 Customer Service Associate vacancies in participating public sector banks. Candidates who qualify in the preliminary examination will be eligible to appear for the mains examination scheduled for 27 December 2026. The direct result link will be available below once IBPS officially activates it.",
+      "rushScore": 125,
+      "active": true
+    },
+    {
       "id": "f79bf1cb4cc6",
       "title": "Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi",
       "sub": "Latest Jobs",
@@ -55,15 +64,6 @@
       "sub": "Latest Jobs",
       "url": "https://uppbpb.gov.in",
       "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "6e0507364114",
-      "title": "IBPS Clerk Prelims Result 2026",
-      "sub": "Result",
-      "url": "https://www.ibps.in/",
-      "details": "As of 23 November 2026, the official result link has not been independently confirmed as active. Candidates should visit the recruitment page regularly to check for the latest announcement.",
       "rushScore": 125,
       "active": true
     }
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "01 Dec 2026, 02:44:14 PM IST",
-  "last_2hr_sync_iso": "2026-12-01T14:44:14+05:30",
+  "last_2hr_sync_ist": "02 Dec 2026, 01:01:21 PM IST",
+  "last_2hr_sync_iso": "2026-12-02T13:01:21+05:30",
   "last_trigger_source": "schedule"
 }
