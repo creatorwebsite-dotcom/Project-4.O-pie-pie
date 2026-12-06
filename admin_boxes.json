@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-06 06:56:21 AM IST",
+  "updated_at": "2026-12-06 03:18:07 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 10,
-  "unseen_auto_published_count": 1294,
+  "pruned_posts_last_run": 202,
+  "unseen_auto_published_count": 1066,
   "category_counts": {
-    "latest_jobs": 321,
-    "results": 246,
-    "admit_cards": 306,
-    "answer_keys": 87,
-    "syllabus": 112,
-    "admissions": 222
+    "latest_jobs": 273,
+    "results": 204,
+    "admit_cards": 255,
+    "answer_keys": 74,
+    "syllabus": 85,
+    "admissions": 175
   },
   "trending_top_6": [
     {
@@ -59,12 +59,12 @@
       "active": true
     },
     {
-      "id": "f62232a5a7fa",
-      "title": "Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
-      "rushScore": 125,
+      "id": "f8b36dafa326",
+      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
+      "sub": "Admit Card",
+      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
+      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
+      "rushScore": 123,
       "active": true
     }
   ],
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "06 Dec 2026, 06:56:35 AM IST",
-  "last_2hr_sync_iso": "2026-12-06T06:56:35+05:30",
+  "last_2hr_sync_ist": "06 Dec 2026, 03:19:02 PM IST",
+  "last_2hr_sync_iso": "2026-12-06T15:19:02+05:30",
   "last_trigger_source": "schedule"
 }
