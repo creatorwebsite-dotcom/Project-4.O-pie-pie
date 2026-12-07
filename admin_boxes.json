@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-07 07:12:08 AM IST",
+  "updated_at": "2026-12-07 04:24:23 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 14,
-  "unseen_auto_published_count": 1150,
+  "pruned_posts_last_run": 13,
+  "unseen_auto_published_count": 1192,
   "category_counts": {
-    "latest_jobs": 290,
-    "results": 225,
-    "admit_cards": 261,
-    "answer_keys": 85,
-    "syllabus": 96,
-    "admissions": 193
+    "latest_jobs": 295,
+    "results": 236,
+    "admit_cards": 274,
+    "answer_keys": 87,
+    "syllabus": 99,
+    "admissions": 201
   },
   "trending_top_6": [
     {
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "07 Dec 2026, 07:12:20 AM IST",
-  "last_2hr_sync_iso": "2026-12-07T07:12:20+05:30",
+  "last_2hr_sync_ist": "07 Dec 2026, 04:24:35 PM IST",
+  "last_2hr_sync_iso": "2026-12-07T16:24:35+05:30",
   "last_trigger_source": "schedule"
 }
