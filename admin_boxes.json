@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-09 06:01:14 AM IST",
+  "updated_at": "2026-12-09 07:39:19 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 128,
-  "unseen_auto_published_count": 1204,
+  "pruned_posts_last_run": 140,
+  "unseen_auto_published_count": 1177,
   "category_counts": {
-    "latest_jobs": 288,
-    "results": 247,
-    "admit_cards": 283,
-    "answer_keys": 98,
-    "syllabus": 89,
-    "admissions": 199
+    "latest_jobs": 281,
+    "results": 252,
+    "admit_cards": 284,
+    "answer_keys": 100,
+    "syllabus": 84,
+    "admissions": 176
   },
   "trending_top_6": [
     {
@@ -20,6 +20,15 @@
       "url": "https://apply.upessc.org/",
       "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
       "rushScore": 140,
+      "active": true
+    },
+    {
+      "id": "e4ffa7c123ad",
+      "title": "Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in",
+      "details": "Official notification for Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 125,
       "active": true
     },
     {
@@ -41,15 +50,6 @@
       "active": true
     },
     {
-      "id": "b852f11bc72a",
-      "title": "UPPSC RO / ARO Online Form 2026 – Last Date Today",
-      "sub": "Today Last Date",
-      "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=H&FID=946",
-      "details": "Application Fee For General / OBC / EWS : ₹ 125/- For SC / ST :₹ 65/- For PH : ₹ 25/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-      "rushScore": 122,
-      "active": true
-    },
-    {
       "id": "209218f594dc",
       "title": "SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification",
       "sub": "Latest Jobs",
@@ -59,11 +59,11 @@
       "active": true
     },
     {
-      "id": "1481b4aa038c",
-      "title": "IBPS PO Interview Admit Card 2026",
+      "id": "e61a446cb8e5",
+      "title": "UPPSC Medical Officer and Other Post Exam City 2026",
       "sub": "Admit Card",
-      "url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
-      "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS PO Interview Admit Card 2026 on 2 December 2026 for the recruitment of Probationary Officers and Management Trainees under CRP PO/MT-XVI. Candidates shortlisted for the interview can download their call letters from the official website, ibps.in, using their registration number or roll number and password or date of birth.",
+      "url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwRxiCDmIRUj7XBVGL79lLUvFbYPw7nMLE0D7xaU6X9dLVXEiWKfk1SgSPfZPbS12Cq6qYOj7tKw4rjpSYmH06hjmTA0LYTIzoGzEcmSkm2wKk0aO7gjMv4578mGua1vwT9G3pPqZNfZF1JBJciiixm49FGaiGEXAXWqwvTDIZx6FJeh13R96s7qiJZiMnI3a9o=",
+      "details": "UPPSC Medical Officer and Other Post Exam City 2026 official notification, post-wise eligibility, exam pattern, syllabus and direct links.",
       "rushScore": 118,
       "active": true
     }
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "09 Dec 2026, 06:01:30 AM IST",
-  "last_2hr_sync_iso": "2026-12-09T06:01:30+05:30",
+  "last_2hr_sync_ist": "09 Dec 2026, 07:39:55 PM IST",
+  "last_2hr_sync_iso": "2026-12-09T19:39:55+05:30",
   "last_trigger_source": "schedule"
 }
