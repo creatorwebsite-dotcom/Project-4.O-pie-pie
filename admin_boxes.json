@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-08 06:15:14 PM IST",
+  "updated_at": "2026-12-09 06:01:14 AM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 7,
-  "unseen_auto_published_count": 1287,
+  "pruned_posts_last_run": 128,
+  "unseen_auto_published_count": 1204,
   "category_counts": {
-    "latest_jobs": 311,
-    "results": 254,
-    "admit_cards": 296,
-    "answer_keys": 102,
-    "syllabus": 107,
-    "admissions": 217
+    "latest_jobs": 288,
+    "results": 247,
+    "admit_cards": 283,
+    "answer_keys": 98,
+    "syllabus": 89,
+    "admissions": 199
   },
   "trending_top_6": [
     {
@@ -23,38 +23,11 @@
       "active": true
     },
     {
-      "id": "4e1e27f5daef",
-      "title": "UPSSSC JE Online Form (1156 Posts)",
-      "sub": "Today Last Date",
-      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/ViewPdf-2.pdf",
-      "details": "Application Fee General, OBC, EWS : ₹ 25/- SC, ST : ₹ 25/- PH Candidates : ₹ 25/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-      "rushScore": 132,
-      "active": true
-    },
-    {
-      "id": "c81363543b5f",
-      "title": "UPSSSC Junior Engineer JE (Mechanical) Online Form 2026 (1156 Posts) – Last Date Today",
-      "sub": "Today Last Date",
-      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/ViewPdf-2.pdf",
-      "details": "Application Fee General, OBC, EWS : ₹ 25/- SC, ST : ₹ 25/- PH Candidates : ₹ 25/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
-      "rushScore": 132,
-      "active": true
-    },
-    {
       "id": "0b83fe674ce6",
       "title": "IBPS Clerk Prelims Result 2026 Out Today",
       "sub": "Result",
       "url": "https://www.ibps.in/",
       "details": "The IBPS Clerk recruitment process is being conducted for 11,663 Customer Service Associate vacancies in participating public sector banks. Candidates who qualify in the preliminary examination will be eligible to appear for the mains examination scheduled for 27 December 2026. The direct result link will be available below once IBPS officially activates it.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "f79bf1cb4cc6",
-      "title": "Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 125,
       "active": true
     },
@@ -65,6 +38,33 @@
       "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
       "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
       "rushScore": 123,
+      "active": true
+    },
+    {
+      "id": "b852f11bc72a",
+      "title": "UPPSC RO / ARO Online Form 2026 – Last Date Today",
+      "sub": "Today Last Date",
+      "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=307&flag=H&FID=946",
+      "details": "Application Fee For General / OBC / EWS : ₹ 125/- For SC / ST :₹ 65/- For PH : ₹ 25/- Payment Mode (Online): You can make the payment using the following methods: Debit Card Credit Card Internet Banking IMPS Cash Card / Mobile Wallet",
+      "rushScore": 122,
+      "active": true
+    },
+    {
+      "id": "209218f594dc",
+      "title": "SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification",
+      "sub": "Latest Jobs",
+      "url": "https://ssc.gov.in",
+      "details": "Official notification for SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 121,
+      "active": true
+    },
+    {
+      "id": "1481b4aa038c",
+      "title": "IBPS PO Interview Admit Card 2026",
+      "sub": "Admit Card",
+      "url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS PO Interview Admit Card 2026 on 2 December 2026 for the recruitment of Probationary Officers and Management Trainees under CRP PO/MT-XVI. Candidates shortlisted for the interview can download their call letters from the official website, ibps.in, using their registration number or roll number and password or date of birth.",
+      "rushScore": 118,
       "active": true
     }
   ],
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "08 Dec 2026, 06:15:28 PM IST",
-  "last_2hr_sync_iso": "2026-12-08T18:15:28+05:30",
+  "last_2hr_sync_ist": "09 Dec 2026, 06:01:30 AM IST",
+  "last_2hr_sync_iso": "2026-12-09T06:01:30+05:30",
   "last_trigger_source": "schedule"
 }
