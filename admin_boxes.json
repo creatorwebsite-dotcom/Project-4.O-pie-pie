@@ -1,27 +1,18 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-11 06:31:23 AM IST",
+  "updated_at": "2026-12-11 11:03:03 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 159,
-  "unseen_auto_published_count": 1076,
+  "pruned_posts_last_run": 86,
+  "unseen_auto_published_count": 1059,
   "category_counts": {
-    "latest_jobs": 251,
-    "results": 232,
-    "admit_cards": 249,
-    "answer_keys": 108,
-    "syllabus": 84,
-    "admissions": 152
+    "latest_jobs": 248,
+    "results": 233,
+    "admit_cards": 232,
+    "answer_keys": 112,
+    "syllabus": 81,
+    "admissions": 153
   },
   "trending_top_6": [
-    {
-      "id": "2e8d379fabc1",
-      "title": "UPESSC 17735 Assistant Teacher Online Form 2026",
-      "sub": "Date Extended",
-      "url": "https://apply.upessc.org/",
-      "details": "Update: UPESSC has extended the last date for online application and fee payment for Advertisement No. 07/2026 (TGT) to 28 November 2026, and the last date for correction in the online application to 30 November 2026. The written examination dates (23 and 24 December 2026) and all other terms are unchanged.",
-      "rushScore": 140,
-      "active": true
-    },
     {
       "id": "e4ffa7c123ad",
       "title": "Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse",
@@ -41,15 +32,6 @@
       "active": true
     },
     {
-      "id": "f8b36dafa326",
-      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
-      "sub": "Admit Card",
-      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
-      "details": "IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
-      "rushScore": 123,
-      "active": true
-    },
-    {
       "id": "85180eb226bc",
       "title": "SBI Specialist Officer SCO Online Form 2026 – Last Date Today",
       "sub": "Today Last Date",
@@ -65,6 +47,24 @@
       "url": "https://ssc.gov.in",
       "details": "Official notification for SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
       "rushScore": 121,
+      "active": true
+    },
+    {
+      "id": "93406d31f7ff",
+      "title": "Telangana Police Constable Hall Ticket 2026",
+      "sub": "Admit Card",
+      "url": "https://www.tgprb.in/applive/login",
+      "details": "The Telangana State Level Police Recruitment Board (TGPRB) will release the Telangana Police Constable Hall Ticket 2026 on 12 December 2026 at 8:00 AM. Candidates who have successfully applied for 7,112 Police Constable and equivalent posts under Notification No. 189/Rect./Rect-2/2026 can download their hall tickets from the official website, tgprb.in.",
+      "rushScore": 118,
+      "active": true
+    },
+    {
+      "id": "6e4422d1853d",
+      "title": "IBPS RRB PO Prelims Result 2026 Out",
+      "sub": "Result",
+      "url": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS RRB PO Prelims Result 2026 on 11 December 2026. Candidates who appeared for the Officer Scale I Preliminary Examination under CRP RRBs-XV can check their qualifying status through the official website, ibps.in.",
+      "rushScore": 118,
       "active": true
     }
   ],
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "11 Dec 2026, 06:31:38 AM IST",
-  "last_2hr_sync_iso": "2026-12-11T06:31:38+05:30",
+  "last_2hr_sync_ist": "11 Dec 2026, 11:03:14 PM IST",
+  "last_2hr_sync_iso": "2026-12-11T23:03:14+05:30",
   "last_trigger_source": "schedule"
 }
