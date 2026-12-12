@@ -1,16 +1,16 @@
 {
   "project_repo": "Project-4.O-pie-pie",
-  "updated_at": "2026-12-11 11:03:03 PM IST",
+  "updated_at": "2026-12-12 02:36:50 PM IST",
   "window_days": 15,
-  "pruned_posts_last_run": 86,
-  "unseen_auto_published_count": 1059,
+  "pruned_posts_last_run": 6,
+  "unseen_auto_published_count": 1165,
   "category_counts": {
-    "latest_jobs": 248,
-    "results": 233,
-    "admit_cards": 232,
-    "answer_keys": 112,
-    "syllabus": 81,
-    "admissions": 153
+    "latest_jobs": 274,
+    "results": 255,
+    "admit_cards": 264,
+    "answer_keys": 122,
+    "syllabus": 89,
+    "admissions": 161
   },
   "trending_top_6": [
     {
@@ -50,20 +50,20 @@
       "active": true
     },
     {
+      "id": "11f1dbf555a6",
+      "title": "West Bengal CM announces police recruitment for 28,000 posts by 2027",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in",
+      "details": "Official notification for West Bengal CM announces police recruitment for 28,000 posts by 2027. Check important dates, post-wise eligibility, exam pattern, syllabus and direct official links below.",
+      "rushScore": 119,
+      "active": true
+    },
+    {
       "id": "93406d31f7ff",
       "title": "Telangana Police Constable Hall Ticket 2026",
       "sub": "Admit Card",
       "url": "https://www.tgprb.in/applive/login",
       "details": "The Telangana State Level Police Recruitment Board (TGPRB) will release the Telangana Police Constable Hall Ticket 2026 on 12 December 2026 at 8:00 AM. Candidates who have successfully applied for 7,112 Police Constable and equivalent posts under Notification No. 189/Rect./Rect-2/2026 can download their hall tickets from the official website, tgprb.in.",
-      "rushScore": 118,
-      "active": true
-    },
-    {
-      "id": "6e4422d1853d",
-      "title": "IBPS RRB PO Prelims Result 2026 Out",
-      "sub": "Result",
-      "url": "https://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
-      "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS RRB PO Prelims Result 2026 on 11 December 2026. Candidates who appeared for the Officer Scale I Preliminary Examination under CRP RRBs-XV can check their qualifying status through the official website, ibps.in.",
       "rushScore": 118,
       "active": true
     }
@@ -83,7 +83,7 @@
     "facebook": ""
   },
   "new_custom_boxes": [],
-  "last_2hr_sync_ist": "11 Dec 2026, 11:03:14 PM IST",
-  "last_2hr_sync_iso": "2026-12-11T23:03:14+05:30",
+  "last_2hr_sync_ist": "12 Dec 2026, 02:37:03 PM IST",
+  "last_2hr_sync_iso": "2026-12-12T14:37:03+05:30",
   "last_trigger_source": "schedule"
 }
